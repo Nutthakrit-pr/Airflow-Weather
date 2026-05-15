@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Docker Database Data (ป้องกันไม่ให้เอาไฟล์ DB ขนาดใหญ่ขึ้น GitHub)
+postgres_data/
+
+# Airflow system files
+logs/
+plugins/
+airflow.db
+airflow-webserver.pid
+
+# Project Data (Ignore local data files)
+# เราจะไม่เอาไฟล์ข้อมูลดิบขึ้น GitHub เพื่อประหยัดพื้นที่
+data/*.csv
+data/*.parquet
+data/Invalid/*.csv
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
